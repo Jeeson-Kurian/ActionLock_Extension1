@@ -1,7 +1,5 @@
 # ActionLock_Extension1
 
-> **How this was built:** Built with AI pair-programming (Claude Code). Architecture, design decisions and testing are my own. — Jeeson Kurian
-
 Review the outcome of an authorised DynamoDB table change. This read-only companion links the AWS request to an ActionLock decision receipt and compares the attempt with a separate observation of the target table.
 
 ## Try the synthetic protected-table case
